@@ -52,7 +52,7 @@ cargo run --quiet --locked -p si-tools --bin si-release -- installer run --force
 
 Prerequisites:
 
-- Rust `1.94.0` for local source builds (see `rust-toolchain.toml`).
+- Rust `1.100.1` for local source builds (see `rust-toolchain.toml`).
 - Installed `si` for normal usage, or `target/release/si` if you want to run the just-built binary directly from source.
 
 Build the local source binary:
